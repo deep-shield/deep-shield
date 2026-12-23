@@ -25,6 +25,9 @@
 <img src="https://github-readme-stats.vercel.app/api?username=deep-shield&theme=dark&hide_border=true&bg_color=0d1117&title_color=5CFF8A&text_color=c9d1d9&icon_color=5CFF8A" alt="GitHub stats" />
 <img src="https://streak-stats.demolab.com?user=deep-shield&theme=dark" alt="Streak" />
 
+<img src="https://github-profile-trophy.vercel.app/?username=deep-shield&theme=dark&no-bg=true&margin-w=4" alt="Profile trophies" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=deep-shield&theme=dark&hide_border=true&bg_color=0d1117&title_color=5CFF8A&text_color=c9d1d9&layout=compact" alt="Top languages" />
+
 </div>
 
 ---
@@ -209,6 +212,43 @@ eds:
     - Reverse Engineering roles
     - Open-source collaboration
 ```
+
+---
+
+<h2 align="center">Currently Learning</h2>
+
+<div align="center">
+
+<img src="https://progress-bar.dev/40?title=Static+Analysis" alt="Static Analysis 40%"/>
+<img src="https://progress-bar.dev/25?title=Dynamic+Analysis" alt="Dynamic Analysis 25%"/>
+<img src="https://progress-bar.dev/30?title=Reverse+Engineering" alt="Reverse Engineering 30%"/>
+<img src="https://progress-bar.dev/15?title=YARA+Rules" alt="YARA Rules 15%"/>
+<img src="https://progress-bar.dev/10?title=Malware+Triage" alt="Malware Triage 10%"/>
+
+</div>
+
+---
+
+<h2 align="center">Roadmap</h2>
+
+```mermaid
+flowchart LR
+    A["C/C++ + Python"] --> B["Static analysis"]
+    B --> C["Dynamic analysis"]
+    C --> D["Reverse engineering"]
+    D --> E["YARA + sandbox"]
+    E --> F["Kaspersky Lab"]
+```
+
+---
+
+<h2 align="center">Contribution Snake</h2>
+
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/deep-shield/deep-shield/main/snake.svg" alt="Contribution snake" width="900"/>
+
+</div>
 
 ---
 
