@@ -138,7 +138,7 @@ int main(int argc, char** argv) {
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/deep-shield/deep-shield/main/terminal.svg" alt="Animated analysis terminal" width="900"/>
+<img src="https://raw.githubusercontent.com/deep-shield/deep-shield/main/terminal.svg?v=2" alt="Animated analysis terminal" width="900"/>
 
 </div>
 
