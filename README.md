@@ -34,6 +34,29 @@
 
 <h2 align="center">About</h2>
 
+<pre>
+      .-------------.
+     /   E D S       \
+    |    [ ✓ ]        |
+    |  malware lab    |
+     \               /
+      \             /
+       \           /
+        \         /
+         \       /
+          \     /
+           \   /
+            \ /
+             V
+</pre>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/status-learning_malware_analysis-0E7A3D?style=flat-square"/>
+  <img src="https://img.shields.io/badge/focus-reverse_engineering-00599C?style=flat-square"/>
+  <img src="https://img.shields.io/badge/coffee-infinity-B7410E?style=flat-square"/>
+  <img src="https://img.shields.io/badge/vibe-rookie-9B8CFF?style=flat-square"/>
+</p>
+
 I'm a **malware analysis enthusiast and security learner**, just starting my journey in the field. I study static and dynamic analysis of malicious software, reverse engineering, vulnerability research and system protection — honestly, from the very beginning.
 
 I like understanding the layer below the one I'm working on, whether that's the structure of an executable or how a program interacts with the system. Right now I'm building my skills with C/C++ and Python, and experimenting with local AI assistants on Ollama.
@@ -249,73 +272,6 @@ flowchart LR
 
 ---
 
-<h2 align="center">60 Ideas (all mine)</h2>
-
-My own project ideas — security, reversing, C++, Python, AI. Not copied from anyone.
-
-1. YARA rule generator from extracted strings
-2. Hash lookup CLI for known samples
-3. Import table diff tool between two PEs
-4. Packer detector with entropy heatmap
-5. Behavioral sandbox runner in Docker
-6. C2 domain defanger CLI
-7. YARA rule linter and formatter
-8. PE overlay extractor
-9. Resource extractor (icons, strings, bitmaps)
-10. IMPHASH calculator for imports
-11. Section permissions analyzer (RWX sections)
-12. TLS callback finder
-13. API hash resolver
-14. Simple XOR string decryptor lab
-15. Section entropy visualizer
-16. PE header structure visualizer
-17. Malware family clustering by imports
-18. YARA rule matcher with GUI
-19. AI sandbox report summarizer
-20. AV alert log analyzer
-21. Phishing URL defanger web tool
-22. Suspicious script detector (PowerShell/VBS)
-23. Office macro analyzer
-24. C++ reversing practice challenges
-25. Safe buffer overflow teaching lab
-26. Stack canary visualizer
-27. ASLR research notes (defensive)
-28. Shellcode scanner with EICAR test only
-29. YARA rule pack for common trojans
-30. Sigma rule converter
-31. MITRE ATT&CK mapper for samples
-32. Threat intel feed aggregator
-33. IOC extractor from logs
-34. Offline domain reputation checker
-35. Malware certificate signer verifier
-36. Authenticode signature checker
-37. PE timestamp analyzer
-38. Import ordering anomaly detector
-39. Section name anomaly detector
-40. Entropy outlier detector
-41. Packer identification database
-42. UPX unpacking helper
-43. API call logger for own test apps
-44. Process hollowing detector (defensive)
-45. Injection detector for own apps
-46. YARA rule testing framework
-47. Malware sample naming convention tool
-48. Allow/deny hash set manager
-49. AI-assisted YARA rule writer
-50. AI decompilation explainer
-51. Reverse engineering learning path generator
-52. Secure C++ coding checklist linter
-53. Safe format string vulnerability demo
-54. Integer overflow detector for own code
-55. Secure coding quiz generator
-56. CTF-style reversing challenge pack
-57. Malware analysis report template generator
-58. Threat hunting query builder
-59. Personal malware analysis journal app
-60. Behavioral signature generator for own samples
-
----
-
 <h2 align="center">Connect</h2>
 
 <div align="center">
@@ -330,7 +286,5 @@ My own project ideas — security, reversing, C++, Python, AI. Not copied from a
 <div align="center">
 
 <i>From malware analysis to reverse engineering to security tools, I like understanding the whole thing.</i>
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:6EE7B7,50:10B981,100:065F46&height=120&section=footer" />
 
 </div>
