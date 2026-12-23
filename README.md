@@ -25,7 +25,9 @@
 <img src="https://github-readme-stats.vercel.app/api?username=deep-shield&theme=dark&hide_border=true&bg_color=0d1117&title_color=5CFF8A&text_color=c9d1d9&icon_color=5CFF8A" alt="GitHub stats" />
 <img src="https://streak-stats.demolab.com?user=deep-shield&theme=dark" alt="Streak" />
 
-<img src="https://github-profile-trophy.vercel.app/?username=deep-shield&theme=dark&no-bg=true&margin-w=4" alt="Profile trophies" />
+<img src="https://img.shields.io/badge/Trophy-Rookie-E6C46B?style=flat-square"/>
+<img src="https://img.shields.io/badge/Achievement-First_Commit-0E7A3D?style=flat-square"/>
+<img src="https://img.shields.io/badge/Status-Learning-9B8CFF?style=flat-square"/>
 <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=deep-shield&theme=dark&hide_border=true&bg_color=0d1117&title_color=5CFF8A&text_color=c9d1d9&layout=compact" alt="Top languages" />
 
 </div>
@@ -247,15 +249,14 @@ eds:
 
 <h2 align="center">Currently Learning</h2>
 
-<div align="center">
 
-<img src="https://progress-bar.dev/40?title=Static+Analysis" alt="Static Analysis 40%"/>
-<img src="https://progress-bar.dev/25?title=Dynamic+Analysis" alt="Dynamic Analysis 25%"/>
-<img src="https://progress-bar.dev/30?title=Reverse+Engineering" alt="Reverse Engineering 30%"/>
-<img src="https://progress-bar.dev/15?title=YARA+Rules" alt="YARA Rules 15%"/>
-<img src="https://progress-bar.dev/10?title=Malware+Triage" alt="Malware Triage 10%"/>
-
-</div>
+```text
+Static Analysis        ████████░░░░░░░░░░░░  40%
+Dynamic Analysis       █████░░░░░░░░░░░░░░░  25%
+Reverse Engineering    ██████░░░░░░░░░░░░░░  30%
+YARA Rules             ███░░░░░░░░░░░░░░░░░  15%
+Malware Triage         ██░░░░░░░░░░░░░░░░░░  10%
+```
 
 ---
 
