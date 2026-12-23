@@ -3,7 +3,7 @@
 <img width="100%" src="https://raw.githubusercontent.com/deep-shield/deep-shield/main/banner.svg" alt="deep-shield — anime to combat mode" />
 
 <a href="https://github.com/deep-shield">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=4ADE80&center=true&vCenter=true&width=820&height=50&lines=Malware+analysis+%26+reverse+engineering;Static+%2B+dynamic+sample+analysis;C%2FC%2B%2B+and+Python+security+tools;Career+goal%3A+Kaspersky+Lab" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=4ADE80&center=true&vCenter=true&width=820&height=50&lines=Malware+analysis+enthusiast;Learning+static+%2B+dynamic+analysis;C%2FC%2B%2B+and+Python+security+tools;Dream%3A+Kaspersky+Lab" alt="Typing SVG" />
 </a>
 
 <br/>
@@ -20,6 +20,7 @@
 
 <a href="https://deep-shield.github.io/"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" /></a>
 <a href="mailto:deep-shield@users.noreply.github.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+<a href="https://discord.com/users/1535582924085272658"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" /></a>
 <a href="https://github.com/deep-shield"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
 
 <br/>
@@ -34,15 +35,23 @@
 
 <h2 align="center">About</h2>
 
-I'm a **malware analyst and independent security expert** with **4+ years of experience** in the field. My work covers static and dynamic analysis of malicious software, reverse engineering, vulnerability research and system protection.
+I'm a **malware analysis enthusiast and security learner**, just starting my journey in the field. I study static and dynamic analysis of malicious software, reverse engineering, vulnerability research and system protection — honestly, from the very beginning.
 
-I like understanding the layer below the one I'm working on, whether that's the structure of an executable or how a program interacts with the system. Lately that has meant a lot of C/C++ and Python: analysis tooling, security utilities, and local AI assistants built on Ollama.
+I like understanding the layer below the one I'm working on, whether that's the structure of an executable or how a program interacts with the system. Right now I'm building my skills with C/C++ and Python, and experimenting with local AI assistants on Ollama.
 
-Most of what I build ends up shipped rather than shelved: public projects, releases on GitHub, installers people download.
-
-> **Open to** &nbsp;·&nbsp; Malware Analysis roles &nbsp;·&nbsp; Reverse Engineering roles &nbsp;·&nbsp; Security Research &nbsp;·&nbsp; Open-source collaboration
+> **Open to** &nbsp;·&nbsp; Junior Malware Analysis roles &nbsp;·&nbsp; Internships &nbsp;·&nbsp; Reverse Engineering &nbsp;·&nbsp; Open-source collaboration
 
 > **In honor of Dr. Alan Solomon** — the pioneer who taught the world to dissect computer viruses at the code level. Creator of Dr. Solomon's Anti-Virus Toolkit, he laid the foundations of modern antivirus research. We stand on his shoulders.
+
+---
+
+<h2 align="center">Live Terminal</h2>
+
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/deep-shield/deep-shield/main/terminal.svg" alt="Animated analysis terminal" width="900"/>
+
+</div>
 
 ---
 
@@ -72,7 +81,7 @@ Most of what I build ends up shipped rather than shelved: public projects, relea
 
 | **Achievement** | **Detail** |
 |---|---|
-| **Malware analysis expertise** | 4+ years of independent practice in static/dynamic analysis and reversing |
+| **Currently learning** | Static/dynamic analysis and reversing — from the very beginning |
 | **Reverse engineering** | Executable analysis, vulnerability research, system protection |
 | **Security tooling** | Custom C/C++ and Python utilities for analysis and defense |
 | **AI-assisted development** | Local AI assistants and learning software built with Ollama |
@@ -87,8 +96,8 @@ Most of what I build ends up shipped rather than shelved: public projects, relea
 ```yaml
 deep-shield:
   learning:
-    - Advanced reverse engineering
-    - Kernel-level malware analysis
+    - Static and dynamic malware analysis
+    - Reverse engineering basics
     - Threat intelligence and incident response
     - Malware analysis history (Dr. Alan Solomon)
   building:
@@ -104,9 +113,9 @@ deep-shield:
     - Malware behavior and persistence
   career_goal: Kaspersky Lab
   open_to:
-    - Malware Analysis roles
+    - Junior Malware Analysis roles
+    - Internships
     - Reverse Engineering roles
-    - Security Research positions
     - Open-source collaboration
 ```
 
@@ -117,6 +126,7 @@ deep-shield:
 <div align="center">
 
 <a href="mailto:deep-shield@users.noreply.github.com"><img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+<a href="https://discord.com/users/1535582924085272658"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" /></a>
 <a href="https://github.com/deep-shield"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
 <a href="https://deep-shield.github.io/"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" /></a>
 
