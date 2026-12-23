@@ -1,6 +1,6 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:065F46,50:10B981,100:6EE7B7&height=210&section=header&text=deep-shield&fontSize=42&fontColor=FFFFFF&fontAlignY=36&desc=Malware%20Analyst%20%E2%80%A2%20Reverse%20Engineering%20%E2%80%A2%20Security%20Research%20%E2%80%A2%204+%20Years&descSize=18&descAlignY=58&animation=fadeIn" />
+<img width="100%" src="https://raw.githubusercontent.com/deep-shield/deep-shield/main/banner.svg" alt="deep-shield — anime to combat mode" />
 
 <a href="https://github.com/deep-shield">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=4ADE80&center=true&vCenter=true&width=820&height=50&lines=Malware+analysis+%26+reverse+engineering;Static+%2B+dynamic+sample+analysis;C%2FC%2B%2B+and+Python+security+tools;Career+goal%3A+Kaspersky+Lab" alt="Typing SVG" />
