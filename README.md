@@ -1,6 +1,6 @@
 <div align="center">
 
-<img width="100%" src="https://raw.githubusercontent.com/deep-shield/deep-shield/main/banner.svg" alt="deep-shield — anime to combat mode" />
+<img width="100%" src="https://raw.githubusercontent.com/deep-shield/deep-shield/main/banner.svg" alt="EDS — anime to combat mode" />
 
 <p>
   <b>Malware analysis enthusiast · Learning static + dynamic analysis · C/C++ and Python · Dream: Kaspersky Lab</b>
@@ -16,7 +16,6 @@
 <br/>
 
 <a href="https://deep-shield.github.io/"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" /></a>
-<a href="mailto:deep-shield@users.noreply.github.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
 <a href="https://discord.com/users/1535582924085272658"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" /></a>
 <a href="https://github.com/deep-shield"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
 
@@ -186,7 +185,7 @@ int main(int argc, char** argv) {
 <h2 align="center">Current Focus</h2>
 
 ```yaml
-deep-shield:
+eds:
   learning:
     - Static and dynamic malware analysis
     - Reverse engineering basics
@@ -216,8 +215,6 @@ deep-shield:
 <h2 align="center">Connect</h2>
 
 <div align="center">
-
-<a href="mailto:deep-shield@users.noreply.github.com"><img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
 <a href="https://discord.com/users/1535582924085272658"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" /></a>
 <a href="https://github.com/deep-shield"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
 <a href="https://deep-shield.github.io/"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" /></a>

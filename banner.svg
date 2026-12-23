@@ -101,7 +101,7 @@
       <text x="0" y="14" text-anchor="middle" font-family="Consolas,monospace" font-size="34" fill="#5cff8a">✓</text>
     </g>
 
-    <text x="240" y="130" font-family="Segoe UI,Arial,sans-serif" font-size="72" font-weight="bold" fill="url(#titleG)">deep-shield</text>
+    <text x="240" y="130" font-family="Segoe UI,Arial,sans-serif" font-size="72" font-weight="bold" fill="url(#titleG)">EDS</text>
     <text x="244" y="182" font-family="Segoe UI,Arial,sans-serif" font-size="28" fill="#c9d1d9">Aspiring Malware Analyst · Security Enthusiast · Just Starting</text>
     <text x="244" y="228" font-family="Consolas,monospace" font-size="21" fill="#5cff8a">static analysis // dynamic analysis // reverse engineering<tspan>
       <animate attributeName="opacity" values="1;0.2;1" dur="1.6s" repeatCount="indefinite"/>
