@@ -1,13 +1,18 @@
-// analyze.cpp — PE static analysis prototype (defensive research tool)
-// In honor of Dr. Alan Solomon, pioneer of antivirus research.
-#include <cstdint>
+// analyze.cpp — просто смотрим на exe как на документ.
+// Секции, энтропия, пакеры. Для самообучения, ничего боевого.
+// Посвящается Dr. Alan Solomon — он первым показал, как вирусы вскрывают по коду.
+//
+// TODO: добавить разбор импортов и строк (ASCII + UTF-16).
+
 #include <cstdio>
+#include <cstdint>
 #include <cstring>
 #include <cmath>
 #include <fstream>
 #include <iterator>
 #include <vector>
 
+// энтропия куска данных: 0..8, около 8 — обычно упаковано
 static double entropy(const std::vector<uint8_t>& d, size_t off, size_t size) {
     size_t counts[256] = {};
     size_t n = 0;
@@ -28,16 +33,18 @@ int main(int argc, char** argv) {
         std::printf("usage: analyze <sample.exe>\n");
         return 1;
     }
+
     std::ifstream f(argv[1], std::ios::binary);
     if (!f) { std::printf("[-] cannot open file\n"); return 1; }
     std::vector<uint8_t> d((std::istreambuf_iterator<char>(f)),
                             std::istreambuf_iterator<char>());
 
+    // MZ -> PE
     if (d.size() < 0x40 || d[0] != 'M' || d[1] != 'Z') {
         std::printf("[-] not a PE file (no MZ header)\n");
         return 1;
     }
-    auto u32 = [&](size_t o) {
+    auto u32 = [&](size_t o) {   // маленький читалка DWORD, чтобы не тащить windows.h
         return uint32_t(d[o]) | (uint32_t(d[o + 1]) << 8) |
                (uint32_t(d[o + 2]) << 16) | (uint32_t(d[o + 3]) << 24);
     };
@@ -55,7 +62,8 @@ int main(int argc, char** argv) {
     size_t secTable = pe + 24 + optSize;
     for (int i = 0; i < nSections; ++i) {
         size_t s = secTable + size_t(i) * 40;
-        if (s + 40 > d.size()) break;
+        if (s + 40 > d.size()) break;   // файл обрезан — просто стоп
+
         char name[9] = {};
         std::memcpy(name, d.data() + s, 8);
         uint32_t rawSize = u32(s + 16);
