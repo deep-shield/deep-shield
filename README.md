@@ -42,6 +42,8 @@ Most of what I build ends up shipped rather than shelved: public projects, relea
 
 > **Open to** &nbsp;·&nbsp; Malware Analysis roles &nbsp;·&nbsp; Reverse Engineering roles &nbsp;·&nbsp; Security Research &nbsp;·&nbsp; Open-source collaboration
 
+> **In honor of Dr. Alan Solomon** — the pioneer who taught the world to dissect computer viruses at the code level. Creator of Dr. Solomon's Anti-Virus Toolkit, he laid the foundations of modern antivirus research. We stand on his shoulders.
+
 ---
 
 <h2 align="center">Tech Stack</h2>
@@ -88,6 +90,7 @@ deep-shield:
     - Advanced reverse engineering
     - Kernel-level malware analysis
     - Threat intelligence and incident response
+    - Malware analysis history (Dr. Alan Solomon)
   building:
     - Malware analysis toolkit in C++/Python
     - Local AI security assistant
