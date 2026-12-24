@@ -1,6 +1,6 @@
 <div align="center">
 
-<img width="100%" src="https://deep-shield.github.io/banner.gif" alt="EDS — anime to combat mode" />
+<img width="100%" src="https://deep-shield.github.io/banner.png" alt="EDS — malware analyst" />
 
 <p>
   <b>Malware analysis enthusiast · Learning static + dynamic analysis · C/C++ and Python · Dream: Kaspersky Lab</b>
