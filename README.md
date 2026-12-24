@@ -1,6 +1,6 @@
 <div align="center">
 
-<img width="100%" src="https://raw.githubusercontent.com/deep-shield/deep-shield/main/banner.gif?v=3" alt="EDS — anime to combat mode" />
+<img width="100%" src="https://deep-shield.github.io/banner.gif" alt="EDS — anime to combat mode" />
 
 <p>
   <b>Malware analysis enthusiast · Learning static + dynamic analysis · C/C++ and Python · Dream: Kaspersky Lab</b>
@@ -175,7 +175,7 @@ int main(int argc, char** argv) {
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/deep-shield/deep-shield/main/terminal.svg?v=2" alt="Analysis terminal" width="900"/>
+<img src="https://deep-shield.github.io/terminal.svg" alt="Analysis terminal" width="900"/>
 
 </div>
 
